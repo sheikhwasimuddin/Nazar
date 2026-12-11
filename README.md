@@ -182,7 +182,7 @@ cd Nazar
 
 **Group 5 – CSE (IoT)**
 
-** Name**
+**Name**
  Sheikh Wasimuddin 
  Tanmay Patil 
  Vedant Akare 
