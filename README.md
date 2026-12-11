@@ -193,7 +193,7 @@ cd Nazar
 
 **Institution:** Yeshwantrao Chavan College of Engineering (YCCE), Nagpur
 
-**Academic Session:** 2025–2026
+**Academic Batch:** 2023–2027
 
 ---
 
