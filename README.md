@@ -126,8 +126,6 @@ The companion Android application is developed using Kotlin and integrates:
 ## 📸 App Screenshots
  
 <p align="center">
-  <img src="https://drive.google.com/thumbnail?id=13XQp_Oz7Ba-dqsINqGxpMcDtRIRb97Xx&sz=w1000" width="19%" alt="NAZAR app screenshot 1" />
-  <img src="https://drive.google.com/thumbnail?id=1939eqBCM97sMDRTgg0ReFy9cqfegYvz3&sz=w1000" width="19%" alt="NAZAR app screenshot 2" />
   <img src="https://drive.google.com/thumbnail?id=1ZCMRFYFh9vWg2Bdieme-gA4jC74xi7Qp&sz=w1000" width="19%" alt="NAZAR app screenshot 3" />
   <img src="https://drive.google.com/thumbnail?id=1SvkhQu0fy3OdQ8HEwgmxee86_ME7ncG_&sz=w1000" width="19%" alt="NAZAR app screenshot 4" />
   <img src="https://drive.google.com/thumbnail?id=1uubE0yoj89uRR6AxEr5wPjWvWd_4FIfP&sz=w1000" width="19%" alt="NAZAR app screenshot 5" />
